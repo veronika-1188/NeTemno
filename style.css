@@ -22,7 +22,7 @@ h1, h2, h3 {
 }
 
 .header {
-    padding: 1.5vw 1vw;
+    padding: 1.5vw 0vw;
     border-bottom: 1px solid #1a1a1a;
     text-align: center;
 }
@@ -30,7 +30,7 @@ h1, h2, h3 {
 .header__title {
     white-space: nowrap;
     width: 100%;
-    font-size: clamp(18px, 9vw, 80px);
+    font-size: clamp(30px, 10vw, 80px);
     font-weight: 700;
     text-transform: lowercase;
     letter-spacing: -0.02em;
@@ -342,14 +342,12 @@ iframe {
 
 @media (max-width: 600px) {
     .header {
-        padding: 4.5vw 1vw;
+        padding: 4.5vw 0vw;
     }
     .header__subtitle {
    
     font-size: 1rem;
-    text-transform: lowercase;
-    letter-spacing: 0;
-    margin-top: 1.3vw;
+    margin-top: 2vw;
 }
 
     main section {
