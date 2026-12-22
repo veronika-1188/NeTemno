@@ -149,7 +149,7 @@ iframe {
 
 .fest__card-slider {
     position: relative;
-    margin-top: 2rem;
+    margin-top: 0.1rem;
     display: flex;
     align-items: center;
 }
@@ -172,7 +172,6 @@ iframe {
 .slider-slide {
     flex: 0 0 100%;
     scroll-snap-align: center;
-    height: 100%;
     display: flex;
     align-items: center;
     justify-content: center;
@@ -370,7 +369,7 @@ iframe {
     }
 
     .fest__card {
-        padding: 1.5rem;
+        padding: 1rem;
     }
 
     .fest__card::before {
@@ -382,9 +381,7 @@ iframe {
         font-size: 1.5rem;
     }
 
-    .fest__card-slider {
-        height: 260px;
-    }
+    
 
     .slider-slide {
         padding: 0.5rem 2.25rem; 
