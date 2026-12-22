@@ -33,7 +33,7 @@ h1, h2, h3 {
     font-size: clamp(18px, 9vw, 80px);
     font-weight: 700;
     text-transform: lowercase;
-    letter-spacing: -0.03em;
+    letter-spacing: -0.02em;
     line-height: 1;
 }
 
@@ -344,6 +344,13 @@ iframe {
     .header {
         padding: 4.5vw 1vw;
     }
+    .header__subtitle {
+   
+    font-size: 1rem;
+    text-transform: lowercase;
+    letter-spacing: 0;
+    margin-top: 1.3vw;
+}
 
     main section {
         padding: 2rem 1rem;
